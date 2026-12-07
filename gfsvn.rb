@@ -9,7 +9,7 @@ class Gfsvn < Formula
   desc "Subversion with pristine on demand"
   homepage ""
   url "https://code-res-1257584459.cos.ap-guangzhou.myqcloud.com/SVN/MacSVN/subversion-1.16.3.tar.xz"
-  sha256 "6da2868d847b3a4a1d1d9cd1565b334841648c68af6bf18bba073005218250ba"
+  sha256 "2dab2738feaff4e439b16c7901ff597d0dd219d05cc2ef8f87acf4624a6943a3"
   license ""
   def install
     bin.install Dir["bin/*"]
